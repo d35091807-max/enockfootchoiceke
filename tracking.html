@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<head>
+
+    
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Order Tracking | Enock Footchoice</title>
+    <meta name="description" content="Track your Enock Footchoice orders easily using your tracking number.">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BN34HHZRCJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BN34HHZRCJ');
+</script>
+    <!-- End Google Tag Manager -->
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+<iframe src="https://www.googletagmanager.com
+/ns.html?id=G-BN34HHZRCJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <img src="jpg/logo.png" alt="Enock Footchoice Logo" class="logo">
+
+    <nav aria-label="Main navigation">
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="tracking.html" class="active">Tracking</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= MAIN ================= -->
+<main class="tracking-page">
+
+    <!-- Hero -->
+    <section class="tracking-hero">
+        <h1>Track Your Order</h1>
+        <p>Enter your tracking number below to check your order status.</p>
+    </section>
+
+    <!-- Form -->
+    <section class="tracking-form-section">
+        <form id="tracking-form" class="tracking-form" novalidate>
+            <label for="tracking-number">Tracking Number</label>
+            <input
+                type="text"
+                id="tracking-number"
+                name="tracking-number"
+                placeholder="EFC123456789"
+                required
+            >
+            <button type="submit" class="btn">Track Order</button>
+        </form>
+
+        <div id="result" aria-live="polite"></div>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <p>&copy; 2026 Enock Footchoice. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js" defer></script>
+
+<script defer>
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("tracking-form");
+    const result = document.getElementById("result");
+
+    if (!form) return;
+
+    window.dataLayer = window.dataLayer || [];
+
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+
+        const trackingNumber =
+            document.getElementById("tracking-number").value.trim();
+
+        if (!trackingNumber) return;
+
+        // GTM Event
+        dataLayer.push({
+            event: "track_order",
+            tracking_number: trackingNumber
+        });
+
+        // Display result
+        result.innerHTML = `
+            <p>📦 Order <strong>${trackingNumber}</strong>
+            is currently <span style="color:green">In Transit</span>.</p>
+        `;
+    });
+});
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,625 @@
+/* Global styles */
+   body {
+    margin: 50px;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg,rgb(25, 18, 136),black);
+    min-height: 100px;
+    color: white;
+}
+
+/* ==============================
+   WHATSAPP BUTTON
+   ============================== */
+
+.whatsapp-btn {
+  display: block;
+  margin: 12px auto;
+  padding: 10px 18px;
+  background: #25D366;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  width: fit-content;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+/* Header Styles */
+header {
+    padding: 0px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 0.15;
+    box-shadow: 0px 5px 10px rgb(red, green, blue);
+}
+
+.logo {
+    width: 350px;
+    border: 2.5px solid #d32f2f;
+    box-shadow: 0px 5px 10px #d32f2f;
+    height: auto;
+    border-radius: 180px;
+    max-height: 180.5px;
+}
+
+nav menu-icon {
+    display: none;
+    border: #d32f2f;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+}
+nav {
+    display: flex;
+    align-items: normal;
+    gap: 40px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0px;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a.active {
+    color: red;
+    font-weight: 600;
+}
+
+/* ==============================
+   WHATSAPP BUTTON
+   ============================== */
+
+.whatsapp-btn {
+  display: block;
+  margin: 12px auto;
+  padding: 10px 18px;
+  background: #25D366;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  width: fit-content;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+/*Hero Section */
+.hero {
+    padding:80px 40px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.text-container {
+    max-width: 1000px;
+    color: white;
+    background: linear-gradient(200deg, black , rgb(25, 18, 136));
+    padding: 40px;
+    margin: 30px;
+    border-radius: 80px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+h1 span {
+    color: red;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.button {
+    padding: 10px 30px;
+    border: 0.5px solid red;
+    border-radius: 120px;
+    color: darkorange;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: blue;
+    color: white;
+}
+
+/* Shoe image */
+.shoe-image {
+    width: 300px;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 150px;
+}
+
+/* Product Icons */
+.product-icon {
+    position: absolute;
+    right: 180px;
+    top: 160px;
+    transform: translateY(80px);
+    display: flex;
+    flex-direction: column;
+    gap: 4.5px;
+}
+
+
+/* Side icons */
+.icon {
+    width: 80px;
+    height: 80px;
+    margin-right: 60px;
+    box-shadow: 0 0 20px red;
+    border: 0px solid whitesmoke;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.icon img {
+    width: 55px;
+    height: 55px;
+    background-color:whitesmoke;
+    border: -100px solid whitesmoke;
+}
+
+.icon.active{
+    background: white;
+    border: 2px solid blue;
+}
+
+/* More Button */
+.more-button {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.arrow {
+    width: 15px;
+    height: 15px;
+    border-top: 2px solid white;
+    border-right: 2px solid white;
+    transform: rotate(45deg);
+    animation: bounce 1.5s infinite;
+    transition: 0.3s;
+}
+
+.more-button:hover .arrow {
+    border-color: red;
+}
+
+.more-button:active {
+    transform: translateY(8px);
+}
+/* footer section */
+.footer {
+    padding: 0.5px;
+    text-align: center;
+    bottom: -200px;
+    width: 100%;
+    background-color: black blue;
+    color: white;
+    position: relative;
+    box-shadow: 0px -5px 10px rgb(red, green, blue);
+}
+.footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+
+/* PRODUCTS PAGE GRID FIX */
+
+/* Page wrapper */
+.products-page {
+    padding: 40px;
+
+}
+
+/* Hero section */
+.products-hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Product grid section */
+.product-grid {
+    display: grid;
+    margin-bottom: 60px;
+}
+
+.product-grid h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Featured cards */
+.grid .card {
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* Product cards layout */
+.products-page >
+ section + article,
+.products-page article {
+    display: legacy;
+
+}
+
+/* Product cards container */
+.products-page {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 16px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* Individual product card */
+.product-card {
+    width: 100%;
+    background: black blue;
+    color: whitesmoke;
+
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px red;
+}
+
+
+.product-card img {
+    max-width: 1200px;
+    width: 250px;
+    padding: 0 16px;
+    margin: auto;
+    max-height: auto;
+    object-fit: outo;
+    border-radius: 80px;
+    
+}
+
+
+/* Price */
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    display: block;
+    margin: 12px 0;
+    padding: 10px;
+    background: #25D366;
+    color: darkblue;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+
+
+}
+
+/* Back link */
+.back-link {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ===== GALLERY / PRODUCT GRID ===== */
+.product-grid.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 60px;
+  padding: 60px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.gallery-card.product-card {
+  background: black blue;
+  border-radius: 80px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 1px 30px red;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* HOVER EFFECT */
+.gallery-card.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.gallery-card.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: black blue;
+  padding: -60px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* CAPTION */
+.gallery-card .caption {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 15px 0 5px;
+  color: whitesmoke;
+}
+
+/* PRICE */
+.gallery-card .price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #b88b4a; /* luxury gold */
+  margin-bottom: 20px;
+}
+
+/* RESPONSIVE SPACING */
+@media (max-width: 700px) {
+  .product-grid.gallery-grid {
+    padding: 40px 20px;
+    gap: 20px;
+  }
+
+  .gallery-card.product-card img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+  }
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    display: block;
+    margin: 12px 0;
+    padding: 10px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* ==============================
+   CONTACT PAGE
+   ============================== */
+
+.contact-hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: 0;
+}
+
+.contact-hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.contact-hero p {
+  color: red;
+}
+
+/* LAYOUT */
+.contact-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+/* INFO */
+.contact-info h2,
+.contact-form h2 {
+  margin-bottom: 15px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+}
+
+/* FORM */
+.contact-form label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid blue;
+  border-radius: 20px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  margin-top: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+}
+
+.about-page {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-section {
+    margin-bottom: 35px;
+}
+
+.about-section h2 {
+    margin-bottom: 10px;
+}
+
+.values-list {
+    list-style: none;
+    padding: 0;
+}
+
+.values-list li {
+    margin-bottom: 8px;
+}
+
+.about-cta {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* ==============================
+   ENOCK FOOTCHOICE – INPUT RESPONSIVE FIX
+   (NO HTML CHANGES)
+   ============================== */
+
+/* Global input safety */
+input,
+textarea,
+select {
+  box-sizing: border-box;
+  max-width: 100%;
+  font-size: 16px; /* mobile zoom fix */
+}
+
+/* CONTACT + TRACKING + ORDER INPUTS */
+.contact-form input,
+.contact-form textarea,
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"] {
+  width: 100%;
+  max-width: 480px;
+  padding: 14px 16px;
+  border-radius: 22px;
+}
+
+/* MOBILE – full width */
+@media (max-width: 768px) {
+  .contact-form input,
+  .contact-form textarea,
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="tel"] {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* TABLET – balanced */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .contact-form input,
+  .contact-form textarea,
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="tel"] {
+    width: 85%;
+  }
+}
+
+/* DESKTOP – clean & controlled */
+@media (min-width: 1025px) {
+  .contact-form input,
+  .contact-form textarea,
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="tel"] {
+    width: 420px;
+  }
+}
+
+/* KEEP BUTTONS UNTOUCHED */
+input[type="submit"],
+button {
+  width: auto;
+  cursor: pointer;
+}
